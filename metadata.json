@@ -1,0 +1,6 @@
+{
+  "name": "아르켈리온 세계관 안내서",
+  "description": "로맨스 판타지 세계관 '아르켈리온'의 배경, 마법 체계, 귀족 사회, 주요 인물을 안내하는 설명집입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

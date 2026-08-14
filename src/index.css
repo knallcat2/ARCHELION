@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif KR", "Playfair Display", serif;
+  --font-heading: "Playfair Display", "Noto Serif KR", serif;
+  
+  --color-rofan-bg: #fcfaf2;
+  --color-rofan-paper: #ffffff;
+  --color-rofan-emerald: #064e3b;
+  --color-rofan-emerald-light: #f0f9f1;
+  --color-rofan-gold: #b45309;
+  --color-rofan-gold-light: #d97706;
+  --color-rofan-text: #2c1a12;
+  --color-rofan-border: #e5e7eb;
+}
+
+body {
+  font-family: var(--font-serif);
+  background-color: var(--color-rofan-bg);
+  color: var(--color-rofan-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
